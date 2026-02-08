@@ -1,1 +1,39 @@
 /* You can add global styles to this file, and also import other style files */
+
+:root {
+  --marvel-red: #ec1d24;
+  --marvel-black: #202020;
+  --marvel-white: #ffffff;
+}
+
+body {
+  background-color: var(--marvel-black);
+  color: var(--marvel-white);
+}
+
+h1 {
+  color: var(--marvel-red);
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: -1px;
+}
+
+.btn-marvel {
+  background-color: var(--marvel-red);
+  color: var(--marvel-white);
+  border: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.btn-marvel:hover {
+  background-color: #c0151b; /* Un rojo un poco más oscuro para el hover */
+  color: var(--marvel-white);
+  transform: scale(1.05);
+}
+
+dd {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
