@@ -10,10 +10,12 @@
     <dd>{{ age() }}</dd>
 
     <dt>Método:</dt>
-    <dd>{{ getHeroDescription() }}</dd>
+    <dd>{{ heroDescription() }}</dd>
 
     <dt>Capitalizado:</dt>
-    <dd>{{ name().toUpperCase() }}</dd>
+    <!-- <dd>{{ capitalizedName() }}</dd> -->
+    <dd>{{ name() | uppercase }}</dd>
+
   </dl>
 
   <button (click)="changeHero()" class="btn btn-marvel mx-2">
